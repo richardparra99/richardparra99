@@ -90,13 +90,17 @@ Soy desarrollador de software en formación, enfocado en el desarrollo de softwa
       <h3>Control de Calidad de Agua</h3>
       <p>Sistema de gestión y control de calidad del agua basado en microservicios.</p>
       <p><b>Stack:</b> Spring Boot · React · PostgreSQL · Docker</p>
-      <a href="https://github.com/richardparra99/control-calidad-agua">View Repository</a>
+      <a href="https://github.com/richardparra99/control-calidad-agua">
+        <img src="assets/view-repository.svg" alt="View Repository" width="190" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>Gamificación</h3>
       <p>Plataforma de gestión de proyectos, actividades, puntos, niveles y logros.</p>
       <p><b>Stack:</b> Node.js · Express · PostgreSQL · Sequelize · JWT</p>
-      <a href="https://github.com/richardparra99/Gamificacion">View Repository</a>
+      <a href="https://github.com/richardparra99/Gamificacion">
+        <img src="assets/view-repository.svg" alt="View Repository" width="190" />
+      </a>
     </td>
   </tr>
 </table>
@@ -104,8 +108,8 @@ Soy desarrollador de software en formación, enfocado en el desarrollo de softwa
 ## GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=richardparra99&amp;show_icons=true&amp;bg_color=102E33&amp;title_color=0BB28A&amp;text_color=F0F6FC&amp;icon_color=0BB28A&amp;border_color=183D43" alt="GitHub stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richardparra99&amp;layout=compact&amp;bg_color=102E33&amp;title_color=0BB28A&amp;text_color=F0F6FC&amp;border_color=183D43" alt="Top languages" />
+  <img width="48%" src="assets/github-stats.svg" alt="GitHub stats" />
+  <img width="48%" src="assets/top-languages.svg" alt="Top languages" />
 </p>
 
 <p align="center">
