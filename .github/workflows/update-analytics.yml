@@ -20,7 +20,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=richardparra99&show_icons=true&bg_color=102E33&title_color=0BB28A&text_color=F0F6FC&icon_color=0BB28A&border_color=183D43
+          options: username=richardparra99&show_icons=true&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage&bg_color=102E33&title_color=0BB28A&text_color=F0F6FC&icon_color=0BB28A&border_color=183D43
           path: assets/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
